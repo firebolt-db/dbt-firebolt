@@ -1,0 +1,30 @@
+
+=== Test project_root: /tmp/pytest-of-runner/pytest-0/project2
+
+
+Invoking dbt with ['seed']
+[0m07:50:28  Running with dbt=1.12.8
+[0m07:50:28  Registered adapter: firebolt=1.11.0
+[0m07:50:28  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m07:50:28  Found 508 macros
+[0m07:50:28  [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m07:50:28  
+[0m07:50:28  [32mCompleted successfully[0m
+[0m07:50:28  
+[0m07:50:28  Done. PASS=0 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=0
+
+
+Invoking dbt with ['run']
+[0m07:50:28  Running with dbt=1.12.8
+[0m07:50:28  Registered adapter: firebolt=1.11.0
+[0m07:50:29  Found 508 macros
+[0m07:50:29  [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+
+
+Invoking dbt with ['docs', 'generate']
+[0m07:50:29  Running with dbt=1.12.8
+[0m07:50:29  Registered adapter: firebolt=1.11.0
+[0m07:50:29  Found 508 macros
+[0m07:50:29  [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m07:50:29  Building catalog
+[0m07:50:29  Catalog written to /tmp/pytest-of-runner/pytest-0/project2/target/catalog.json
