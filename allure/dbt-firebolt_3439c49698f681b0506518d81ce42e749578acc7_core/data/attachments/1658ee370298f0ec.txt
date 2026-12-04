@@ -1,0 +1,343 @@
+
+=== Test project_root: /tmp/pytest-of-runner/pytest-0/project50
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:25  Running with dbt=1.12.8
+[0m07:56:25  Registered adapter: firebolt=1.11.0
+[0m07:56:25  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m07:56:25  Found 2 models, 508 macros, 1 unit test
+[0m07:56:25  
+[0m07:56:25  Concurrency: 1 threads (target='default')
+[0m07:56:25  
+[0m07:56:25  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:25  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.04s]
+[0m07:56:25  
+[0m07:56:25  Finished running 1 view model in 0 hours 0 minutes and 0.09 seconds (0.09s).
+[0m07:56:25  
+[0m07:56:25  [32mCompleted successfully[0m
+[0m07:56:25  
+[0m07:56:25  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:25  Running with dbt=1.12.8
+[0m07:56:25  Registered adapter: firebolt=1.11.0
+[0m07:56:25  Found 2 models, 508 macros, 1 unit test
+[0m07:56:25  
+[0m07:56:25  Concurrency: 1 threads (target='default')
+[0m07:56:25  
+[0m07:56:25  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:25  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:25  
+[0m07:56:25  Finished running 1 unit test in 0 hours 0 minutes and 0.13 seconds (0.13s).
+[0m07:56:25  
+[0m07:56:25  [32mCompleted successfully[0m
+[0m07:56:25  
+[0m07:56:25  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:25  Running with dbt=1.12.8
+[0m07:56:25  Registered adapter: firebolt=1.11.0
+[0m07:56:25  Found 2 models, 508 macros, 1 unit test
+[0m07:56:25  
+[0m07:56:25  Concurrency: 1 threads (target='default')
+[0m07:56:25  
+[0m07:56:25  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:25  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.05s]
+[0m07:56:25  
+[0m07:56:25  Finished running 1 view model in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m07:56:25  
+[0m07:56:25  [32mCompleted successfully[0m
+[0m07:56:25  
+[0m07:56:25  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:25  Running with dbt=1.12.8
+[0m07:56:25  Registered adapter: firebolt=1.11.0
+[0m07:56:25  Found 2 models, 508 macros, 1 unit test
+[0m07:56:25  
+[0m07:56:25  Concurrency: 1 threads (target='default')
+[0m07:56:25  
+[0m07:56:25  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:26  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:26  
+[0m07:56:26  Finished running 1 unit test in 0 hours 0 minutes and 0.13 seconds (0.13s).
+[0m07:56:26  
+[0m07:56:26  [32mCompleted successfully[0m
+[0m07:56:26  
+[0m07:56:26  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:26  Running with dbt=1.12.8
+[0m07:56:26  Registered adapter: firebolt=1.11.0
+[0m07:56:26  Found 2 models, 508 macros, 1 unit test
+[0m07:56:26  
+[0m07:56:26  Concurrency: 1 threads (target='default')
+[0m07:56:26  
+[0m07:56:26  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:26  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.04s]
+[0m07:56:26  
+[0m07:56:26  Finished running 1 view model in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m07:56:26  
+[0m07:56:26  [32mCompleted successfully[0m
+[0m07:56:26  
+[0m07:56:26  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:26  Running with dbt=1.12.8
+[0m07:56:26  Registered adapter: firebolt=1.11.0
+[0m07:56:26  Found 2 models, 508 macros, 1 unit test
+[0m07:56:26  
+[0m07:56:26  Concurrency: 1 threads (target='default')
+[0m07:56:26  
+[0m07:56:26  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:26  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.11s]
+[0m07:56:26  
+[0m07:56:26  Finished running 1 unit test in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m07:56:26  
+[0m07:56:26  [32mCompleted successfully[0m
+[0m07:56:26  
+[0m07:56:26  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:26  Running with dbt=1.12.8
+[0m07:56:26  Registered adapter: firebolt=1.11.0
+[0m07:56:26  Found 2 models, 508 macros, 1 unit test
+[0m07:56:26  
+[0m07:56:26  Concurrency: 1 threads (target='default')
+[0m07:56:26  
+[0m07:56:26  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:26  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.04s]
+[0m07:56:26  
+[0m07:56:26  Finished running 1 view model in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m07:56:26  
+[0m07:56:26  [32mCompleted successfully[0m
+[0m07:56:26  
+[0m07:56:26  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:26  Running with dbt=1.12.8
+[0m07:56:26  Registered adapter: firebolt=1.11.0
+[0m07:56:26  Found 2 models, 508 macros, 1 unit test
+[0m07:56:26  
+[0m07:56:26  Concurrency: 1 threads (target='default')
+[0m07:56:26  
+[0m07:56:26  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:27  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.11s]
+[0m07:56:27  
+[0m07:56:27  Finished running 1 unit test in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m07:56:27  
+[0m07:56:27  [32mCompleted successfully[0m
+[0m07:56:27  
+[0m07:56:27  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:27  Running with dbt=1.12.8
+[0m07:56:27  Registered adapter: firebolt=1.11.0
+[0m07:56:27  Found 2 models, 508 macros, 1 unit test
+[0m07:56:27  
+[0m07:56:27  Concurrency: 1 threads (target='default')
+[0m07:56:27  
+[0m07:56:27  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:27  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.05s]
+[0m07:56:27  
+[0m07:56:27  Finished running 1 view model in 0 hours 0 minutes and 0.11 seconds (0.11s).
+[0m07:56:27  
+[0m07:56:27  [32mCompleted successfully[0m
+[0m07:56:27  
+[0m07:56:27  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:27  Running with dbt=1.12.8
+[0m07:56:27  Registered adapter: firebolt=1.11.0
+[0m07:56:27  Found 2 models, 508 macros, 1 unit test
+[0m07:56:27  
+[0m07:56:27  Concurrency: 1 threads (target='default')
+[0m07:56:27  
+[0m07:56:27  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:27  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:27  
+[0m07:56:27  Finished running 1 unit test in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m07:56:27  
+[0m07:56:27  [32mCompleted successfully[0m
+[0m07:56:27  
+[0m07:56:27  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:27  Running with dbt=1.12.8
+[0m07:56:27  Registered adapter: firebolt=1.11.0
+[0m07:56:27  Found 2 models, 508 macros, 1 unit test
+[0m07:56:27  
+[0m07:56:27  Concurrency: 1 threads (target='default')
+[0m07:56:27  
+[0m07:56:27  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:27  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.05s]
+[0m07:56:27  
+[0m07:56:27  Finished running 1 view model in 0 hours 0 minutes and 0.11 seconds (0.11s).
+[0m07:56:27  
+[0m07:56:27  [32mCompleted successfully[0m
+[0m07:56:27  
+[0m07:56:27  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:27  Running with dbt=1.12.8
+[0m07:56:27  Registered adapter: firebolt=1.11.0
+[0m07:56:27  Found 2 models, 508 macros, 1 unit test
+[0m07:56:27  
+[0m07:56:27  Concurrency: 1 threads (target='default')
+[0m07:56:27  
+[0m07:56:27  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:27  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:27  
+[0m07:56:27  Finished running 1 unit test in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m07:56:28  
+[0m07:56:28  [32mCompleted successfully[0m
+[0m07:56:28  
+[0m07:56:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:28  Running with dbt=1.12.8
+[0m07:56:28  Registered adapter: firebolt=1.11.0
+[0m07:56:28  Found 2 models, 508 macros, 1 unit test
+[0m07:56:28  
+[0m07:56:28  Concurrency: 1 threads (target='default')
+[0m07:56:28  
+[0m07:56:28  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:28  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.04s]
+[0m07:56:28  
+[0m07:56:28  Finished running 1 view model in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m07:56:28  
+[0m07:56:28  [32mCompleted successfully[0m
+[0m07:56:28  
+[0m07:56:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:28  Running with dbt=1.12.8
+[0m07:56:28  Registered adapter: firebolt=1.11.0
+[0m07:56:28  Found 2 models, 508 macros, 1 unit test
+[0m07:56:28  
+[0m07:56:28  Concurrency: 1 threads (target='default')
+[0m07:56:28  
+[0m07:56:28  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:28  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:28  
+[0m07:56:28  Finished running 1 unit test in 0 hours 0 minutes and 0.13 seconds (0.13s).
+[0m07:56:28  
+[0m07:56:28  [32mCompleted successfully[0m
+[0m07:56:28  
+[0m07:56:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:28  Running with dbt=1.12.8
+[0m07:56:28  Registered adapter: firebolt=1.11.0
+[0m07:56:28  Found 2 models, 508 macros, 1 unit test
+[0m07:56:28  
+[0m07:56:28  Concurrency: 1 threads (target='default')
+[0m07:56:28  
+[0m07:56:28  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:28  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.04s]
+[0m07:56:28  
+[0m07:56:28  Finished running 1 view model in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m07:56:28  
+[0m07:56:28  [32mCompleted successfully[0m
+[0m07:56:28  
+[0m07:56:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:28  Running with dbt=1.12.8
+[0m07:56:28  Registered adapter: firebolt=1.11.0
+[0m07:56:28  Found 2 models, 508 macros, 1 unit test
+[0m07:56:28  
+[0m07:56:28  Concurrency: 1 threads (target='default')
+[0m07:56:28  
+[0m07:56:28  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:29  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:29  
+[0m07:56:29  Finished running 1 unit test in 0 hours 0 minutes and 0.13 seconds (0.13s).
+[0m07:56:29  
+[0m07:56:29  [32mCompleted successfully[0m
+[0m07:56:29  
+[0m07:56:29  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:29  Running with dbt=1.12.8
+[0m07:56:29  Registered adapter: firebolt=1.11.0
+[0m07:56:29  Found 2 models, 508 macros, 1 unit test
+[0m07:56:29  
+[0m07:56:29  Concurrency: 1 threads (target='default')
+[0m07:56:29  
+[0m07:56:29  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:29  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.05s]
+[0m07:56:29  
+[0m07:56:29  Finished running 1 view model in 0 hours 0 minutes and 0.10 seconds (0.10s).
+[0m07:56:29  
+[0m07:56:29  [32mCompleted successfully[0m
+[0m07:56:29  
+[0m07:56:29  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:29  Running with dbt=1.12.8
+[0m07:56:29  Registered adapter: firebolt=1.11.0
+[0m07:56:29  Found 2 models, 508 macros, 1 unit test
+[0m07:56:29  
+[0m07:56:29  Concurrency: 1 threads (target='default')
+[0m07:56:29  
+[0m07:56:29  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:29  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:29  
+[0m07:56:29  Finished running 1 unit test in 0 hours 0 minutes and 0.14 seconds (0.14s).
+[0m07:56:29  
+[0m07:56:29  [32mCompleted successfully[0m
+[0m07:56:29  
+[0m07:56:29  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--select', 'my_upstream_model']
+[0m07:56:29  Running with dbt=1.12.8
+[0m07:56:29  Registered adapter: firebolt=1.11.0
+[0m07:56:29  Found 2 models, 508 macros, 1 unit test
+[0m07:56:29  
+[0m07:56:29  Concurrency: 1 threads (target='default')
+[0m07:56:29  
+[0m07:56:29  1 of 1 START sql view model my_upstream_model .................................. [RUN]
+[0m07:56:29  1 of 1 OK created sql view model my_upstream_model ............................. [[32mSUCCESS[0m in 0.06s]
+[0m07:56:29  
+[0m07:56:29  Finished running 1 view model in 0 hours 0 minutes and 0.12 seconds (0.12s).
+[0m07:56:29  
+[0m07:56:29  [32mCompleted successfully[0m
+[0m07:56:29  
+[0m07:56:29  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['test', '--select', 'my_model']
+[0m07:56:29  Running with dbt=1.12.8
+[0m07:56:29  Registered adapter: firebolt=1.11.0
+[0m07:56:29  Found 2 models, 508 macros, 1 unit test
+[0m07:56:29  
+[0m07:56:29  Concurrency: 1 threads (target='default')
+[0m07:56:29  
+[0m07:56:30  1 of 1 START unit_test my_model::test_my_model ................................. [RUN]
+[0m07:56:30  1 of 1 PASS my_model::test_my_model ............................................ [[32mPASS[0m in 0.10s]
+[0m07:56:30  
+[0m07:56:30  Finished running 1 unit test in 0 hours 0 minutes and 0.13 seconds (0.13s).
+[0m07:56:30  
+[0m07:56:30  [32mCompleted successfully[0m
+[0m07:56:30  
+[0m07:56:30  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
