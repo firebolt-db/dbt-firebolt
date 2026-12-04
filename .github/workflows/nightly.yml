@@ -27,10 +27,10 @@ jobs:
       os_name: ${{ matrix.os }}
 
   tests:
-    # Disabled: the Jaffle Shop workflow stages external tables from S3, and the
-    # CI's S3 access was revoked as a security measure. Re-enable once it has
-    # bucket access again.
-    if: false
+    # Off by default: the Jaffle Shop workflow stages external tables from S3,
+    # and the CI's S3 access was revoked as a security measure. Set the repo
+    # variable NIGHTLY_JAFFLE_SHOP_ENABLED to 'true' once it has access again.
+    if: ${{ vars.NIGHTLY_JAFFLE_SHOP_ENABLED == 'true' }}
     runs-on: ${{ matrix.os }}
     permissions:
       contents: read
