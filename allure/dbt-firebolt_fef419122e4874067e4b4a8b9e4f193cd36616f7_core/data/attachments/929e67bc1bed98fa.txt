@@ -1,0 +1,92 @@
+
+=== Test project_root: /tmp/pytest-of-runner/pytest-0/project9
+
+
+Invoking dbt with ['run', '--vars', 'materialized: view']
+[0m07:50:27  Running with dbt=1.12.8
+[0m07:50:27  Registered adapter: firebolt=1.11.0
+[0m07:50:27  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m07:50:27  Found 1 model, 508 macros
+[0m07:50:27  
+[0m07:50:27  Concurrency: 1 threads (target='default')
+[0m07:50:27  
+[0m07:50:27  1 of 1 START sql view model model_mc_modelface ................................. [RUN]
+[0m07:50:27  1 of 1 OK created sql view model model_mc_modelface ............................ [[32mSUCCESS[0m in 0.06s]
+[0m07:50:27  
+[0m07:50:27  Finished running 1 view model in 0 hours 0 minutes and 0.15 seconds (0.15s).
+[0m07:50:27  
+[0m07:50:27  [32mCompleted successfully[0m
+[0m07:50:27  
+[0m07:50:27  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--vars', 'materialized: table']
+[0m07:50:27  Running with dbt=1.12.8
+[0m07:50:27  Registered adapter: firebolt=1.11.0
+[0m07:50:27  Unable to do partial parsing because config vars, config profile, or config target have changed
+[0m07:50:27  Found 1 model, 508 macros
+[0m07:50:27  
+[0m07:50:27  Concurrency: 1 threads (target='default')
+[0m07:50:27  
+[0m07:50:27  1 of 1 START sql table model model_mc_modelface ................................ [RUN]
+[0m07:50:27  1 of 1 OK created sql table model model_mc_modelface ........................... [[32mSUCCESS[0m in 0.08s]
+[0m07:50:27  
+[0m07:50:27  Finished running 1 table model in 0 hours 0 minutes and 0.17 seconds (0.17s).
+[0m07:50:27  
+[0m07:50:27  [32mCompleted successfully[0m
+[0m07:50:27  
+[0m07:50:27  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--vars', 'materialized: view']
+[0m07:50:27  Running with dbt=1.12.8
+[0m07:50:27  Registered adapter: firebolt=1.11.0
+[0m07:50:27  Unable to do partial parsing because config vars, config profile, or config target have changed
+[0m07:50:28  Found 1 model, 508 macros
+[0m07:50:28  
+[0m07:50:28  Concurrency: 1 threads (target='default')
+[0m07:50:28  
+[0m07:50:28  1 of 1 START sql view model model_mc_modelface ................................. [RUN]
+[0m07:50:28  1 of 1 OK created sql view model model_mc_modelface ............................ [[32mSUCCESS[0m in 0.06s]
+[0m07:50:28  
+[0m07:50:28  Finished running 1 view model in 0 hours 0 minutes and 0.15 seconds (0.15s).
+[0m07:50:28  
+[0m07:50:28  [32mCompleted successfully[0m
+[0m07:50:28  
+[0m07:50:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--vars', 'materialized: incremental']
+[0m07:50:28  Running with dbt=1.12.8
+[0m07:50:28  Registered adapter: firebolt=1.11.0
+[0m07:50:28  Unable to do partial parsing because config vars, config profile, or config target have changed
+[0m07:50:28  Found 1 model, 508 macros
+[0m07:50:28  
+[0m07:50:28  Concurrency: 1 threads (target='default')
+[0m07:50:28  
+[0m07:50:28  1 of 1 START sql incremental model model_mc_modelface .......................... [RUN]
+[0m07:50:28  1 of 1 OK created sql incremental model model_mc_modelface ..................... [[32mSUCCESS[0m in 0.12s]
+[0m07:50:28  
+[0m07:50:28  Finished running 1 incremental model in 0 hours 0 minutes and 0.20 seconds (0.20s).
+[0m07:50:28  
+[0m07:50:28  [32mCompleted successfully[0m
+[0m07:50:28  
+[0m07:50:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '--vars', 'materialized: table', '--full-refresh']
+[0m07:50:28  Running with dbt=1.12.8
+[0m07:50:28  Registered adapter: firebolt=1.11.0
+[0m07:50:28  Unable to do partial parsing because config vars, config profile, or config target have changed
+[0m07:50:28  Found 1 model, 508 macros
+[0m07:50:28  
+[0m07:50:28  Concurrency: 1 threads (target='default')
+[0m07:50:28  
+[0m07:50:29  1 of 1 START sql table model model_mc_modelface ................................ [RUN]
+[0m07:50:29  1 of 1 OK created sql table model model_mc_modelface ........................... [[32mSUCCESS[0m in 0.07s]
+[0m07:50:29  
+[0m07:50:29  Finished running 1 table model in 0 hours 0 minutes and 0.16 seconds (0.16s).
+[0m07:50:29  
+[0m07:50:29  [32mCompleted successfully[0m
+[0m07:50:29  
+[0m07:50:29  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
