@@ -1,0 +1,120 @@
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:34  Running with dbt=1.12.8
+[0m01:28:34  Registered adapter: firebolt=1.11.0
+[0m01:28:34  Found 3 models, 508 macros
+[0m01:28:34  
+[0m01:28:34  Concurrency: 1 threads (target='default')
+[0m01:28:34  
+[0m01:28:35  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:35  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.10s]
+[0m01:28:35  
+[0m01:28:35  Finished running 1 table model in 0 hours 0 minutes and 0.20 seconds (0.20s).
+[0m01:28:35  
+[0m01:28:35  [32mCompleted successfully[0m
+[0m01:28:35  
+[0m01:28:35  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:35  Running with dbt=1.12.8
+[0m01:28:35  Registered adapter: firebolt=1.11.0
+[0m01:28:35  Found 3 models, 508 macros
+[0m01:28:35  
+[0m01:28:35  Concurrency: 1 threads (target='default')
+[0m01:28:35  
+[0m01:28:35  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:35  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.11s]
+[0m01:28:35  
+[0m01:28:35  Finished running 1 table model in 0 hours 0 minutes and 0.20 seconds (0.20s).
+[0m01:28:35  
+[0m01:28:35  [32mCompleted successfully[0m
+[0m01:28:35  
+[0m01:28:35  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:35  Running with dbt=1.12.8
+[0m01:28:35  Registered adapter: firebolt=1.11.0
+[0m01:28:35  Found 3 models, 508 macros
+[0m01:28:35  
+[0m01:28:35  Concurrency: 1 threads (target='default')
+[0m01:28:35  
+[0m01:28:36  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:36  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.10s]
+[0m01:28:36  
+[0m01:28:36  Finished running 1 table model in 0 hours 0 minutes and 0.20 seconds (0.20s).
+[0m01:28:36  
+[0m01:28:36  [32mCompleted successfully[0m
+[0m01:28:36  
+[0m01:28:36  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:36  Running with dbt=1.12.8
+[0m01:28:36  Registered adapter: firebolt=1.11.0
+[0m01:28:36  Found 3 models, 508 macros
+[0m01:28:36  
+[0m01:28:36  Concurrency: 1 threads (target='default')
+[0m01:28:36  
+[0m01:28:36  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:36  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.11s]
+[0m01:28:36  
+[0m01:28:36  Finished running 1 table model in 0 hours 0 minutes and 0.21 seconds (0.21s).
+[0m01:28:36  
+[0m01:28:36  [32mCompleted successfully[0m
+[0m01:28:36  
+[0m01:28:36  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:36  Running with dbt=1.12.8
+[0m01:28:36  Registered adapter: firebolt=1.11.0
+[0m01:28:36  Found 3 models, 508 macros
+[0m01:28:36  
+[0m01:28:36  Concurrency: 1 threads (target='default')
+[0m01:28:36  
+[0m01:28:36  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:36  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.12s]
+[0m01:28:36  
+[0m01:28:36  Finished running 1 table model in 0 hours 0 minutes and 0.21 seconds (0.21s).
+[0m01:28:37  
+[0m01:28:37  [32mCompleted successfully[0m
+[0m01:28:37  
+[0m01:28:37  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:37  Running with dbt=1.12.8
+[0m01:28:37  Registered adapter: firebolt=1.11.0
+[0m01:28:37  Found 3 models, 508 macros
+[0m01:28:37  
+[0m01:28:37  Concurrency: 1 threads (target='default')
+[0m01:28:37  
+[0m01:28:37  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:37  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.11s]
+[0m01:28:37  
+[0m01:28:37  Finished running 1 table model in 0 hours 0 minutes and 0.21 seconds (0.21s).
+[0m01:28:37  
+[0m01:28:37  [32mCompleted successfully[0m
+[0m01:28:37  
+[0m01:28:37  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+
+
+Invoking dbt with ['run', '-s', 'my_model_data_type']
+[0m01:28:37  Running with dbt=1.12.8
+[0m01:28:37  Registered adapter: firebolt=1.11.0
+[0m01:28:37  Found 3 models, 508 macros
+[0m01:28:37  
+[0m01:28:37  Concurrency: 1 threads (target='default')
+[0m01:28:37  
+[0m01:28:37  1 of 1 START sql table model my_model_data_type ................................ [RUN]
+[0m01:28:37  [[33mWARNING[0m]: Detected columns with numeric type and unspecified precision/scale, this can lead to unintended rounding: ['wrong_data_type_column_name']`
+[0m01:28:37  1 of 1 OK created sql table model my_model_data_type ........................... [[32mSUCCESS[0m in 0.10s]
+[0m01:28:37  
+[0m01:28:37  Finished running 1 table model in 0 hours 0 minutes and 0.19 seconds (0.19s).
+[0m01:28:38  
+[0m01:28:38  [32mCompleted successfully[0m
+[0m01:28:38  
+[0m01:28:38  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
