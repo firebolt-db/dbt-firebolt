@@ -1,0 +1,20 @@
+
+=== Test project_root: /tmp/pytest-of-runner/pytest-0/project36
+
+
+Invoking dbt with ['run']
+[0m07:56:28  Running with dbt=1.12.8
+[0m07:56:28  Registered adapter: firebolt=1.11.0
+[0m07:56:28  Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m07:56:28  Found 1 model, 508 macros
+[0m07:56:28  
+[0m07:56:28  Concurrency: 1 threads (target='default')
+[0m07:56:28  
+[0m07:56:28  1 of 1 START sql view model get_current_timestamp .............................. [RUN]
+[0m07:56:28  1 of 1 OK created sql view model get_current_timestamp ......................... [[32mSUCCESS[0m in 0.05s]
+[0m07:56:28  
+[0m07:56:28  Finished running 1 view model in 0 hours 0 minutes and 0.12 seconds (0.12s).
+[0m07:56:28  
+[0m07:56:28  [32mCompleted successfully[0m
+[0m07:56:28  
+[0m07:56:28  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
