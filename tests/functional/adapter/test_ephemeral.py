@@ -66,7 +66,8 @@ class TestEphemeralMultiFirebolt(BaseEphemeralMulti):
             sql_file = fp.read()
 
         sql_file = re.sub(r'\d+', '', sql_file)
-        table_type = 'DIMENSION' if not is_firebolt_core else 'FACT'
+        # No table-type keyword on Core: it only supports plain CREATE TABLE.
+        table_type = '' if is_firebolt_core else 'DIMENSION'
         expected_sql = (
             f'CREATE {table_type} TABLE IF NOT EXISTS double_dependent AS ('
             'with __dbt__cte__base as ('

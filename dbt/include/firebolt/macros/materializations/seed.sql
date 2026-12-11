@@ -8,7 +8,7 @@
     {%- set column_override = model['config'].get('column_types', {}) -%}
     {%- set quote_seed_column = model['config'].get('quote_columns', None) -%}
     {%- set is_firebolt_core = target.url is defined and target.url -%}
-    {%- set default_table_type = 'fact' if is_firebolt_core else 'dimension' -%}
+    {%- set default_table_type = '' if is_firebolt_core else 'dimension' -%}
     {%- set table_type = config.get(
     'table_type',
     default = default_table_type

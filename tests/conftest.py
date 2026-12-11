@@ -102,12 +102,16 @@ def dbt_profile_target() -> dict[str, Any]:
     profile = {
         'type': 'firebolt',
         'threads': 1,
-        'api_endpoint': os.getenv('API_ENDPOINT'),
         'account_name': os.getenv('ACCOUNT_NAME'),
         'database': os.getenv('DATABASE_NAME'),
         'engine_name': os.getenv('ENGINE_NAME'),
         'port': 443,
     }
+    # Only set api_endpoint when it is actually configured: an explicit None
+    # overrides the DEFAULT_API_URL default on FireboltCredentials and then
+    # crashes in the SDK, which a Firebolt Core run has no reason to hit.
+    if os.getenv('API_ENDPOINT'):
+        profile['api_endpoint'] = os.getenv('API_ENDPOINT')
     # add credentials to the profile keys
     if os.getenv('USER_NAME') and os.getenv('PASSWORD'):
         profile['user'] = os.getenv('USER_NAME')

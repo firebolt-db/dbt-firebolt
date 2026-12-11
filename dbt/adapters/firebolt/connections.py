@@ -126,6 +126,7 @@ class FireboltConnectionManager(SQLConnectionManager):
                 database=credentials.database,
                 api_endpoint=credentials.api_endpoint,
                 account_name=credentials.account_name,
+                url=credentials.url,
             )
             handle.cursor().execute('SELECT 1')
             return handle

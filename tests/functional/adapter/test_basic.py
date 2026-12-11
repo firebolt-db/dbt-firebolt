@@ -238,11 +238,15 @@ class TestFireboltCorrectTypeMaterialisation(BaseGenericTests):
     def test_table_type_based_on_is_firebolt_core(
         self, project, is_firebolt_core: bool
     ):
-        # Determine expected and unexpected table types based on Firebolt type
-        expected_table = 'FACT' if is_firebolt_core else 'DIMENSION'
-        expected_table_query = f'CREATE {expected_table} TABLE'
-        unexpected_table = 'DIMENSION' if is_firebolt_core else 'FACT'
-        unexpected_table_query = f'CREATE {unexpected_table} TABLE'
+        # Determine expected and unexpected table types based on Firebolt type.
+        # Core no longer supports CREATE FACT/DIMENSION TABLE, so there must be
+        # no table-type keyword at all there.
+        if is_firebolt_core:
+            expected_table_query = 'CREATE TABLE'
+            unexpected_table_queries = ['CREATE FACT TABLE', 'CREATE DIMENSION TABLE']
+        else:
+            expected_table_query = 'CREATE DIMENSION TABLE'
+            unexpected_table_queries = ['CREATE FACT TABLE']
 
         for command in ['seed', 'run', 'snapshot', 'test']:
             # Run the command with debug and JSON logging to capture SQL statements
@@ -251,10 +255,16 @@ class TestFireboltCorrectTypeMaterialisation(BaseGenericTests):
             )
             assert results is not None, f'Command {command} failed'
 
+            # On Core the empty table type renders as 'CREATE  TABLE'; collapse
+            # whitespace so the checks below are not sensitive to it.
+            log_output = ' '.join(log_output.split())
+
             # Check for unexpected table type - fail immediately if found
-            assert unexpected_table_query not in log_output, (
-                f"Found unexpected '{unexpected_table_query}' in dbt " f'{command} logs'
-            )
+            for unexpected_table_query in unexpected_table_queries:
+                assert unexpected_table_query not in log_output, (
+                    f"Found unexpected '{unexpected_table_query}' in dbt "
+                    f'{command} logs'
+                )
 
             # Check for expected table type
             if command in ['seed', 'run', 'snapshot']:

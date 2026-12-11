@@ -64,6 +64,45 @@ def test_open(connection):
     assert connection.handle == successful_attempt
 
 
+def _open_and_capture_kwargs(credentials) -> dict:
+    """Open a connection with sdk_connect patched out, return its kwargs."""
+    connection = Connection('firebolt', None, credentials)
+    with patch(
+        'dbt.adapters.firebolt.connections.sdk_connect',
+        return_value=MagicMock(spec=SDKConnection),
+    ) as mock_connect:
+        FireboltConnectionManager.open(connection)
+    assert connection.state == 'open'
+    return mock_connect.call_args.kwargs
+
+
+def test_open_passes_url_to_sdk_connect():
+    kwargs = _open_and_capture_kwargs(
+        FireboltCredentials(
+            database='test-db',
+            schema='test-schema',
+            url='http://localhost:3890',
+        )
+    )
+    assert kwargs['url'] == 'http://localhost:3890'
+
+
+def test_open_keeps_engine_and_account_name_without_url():
+    kwargs = _open_and_capture_kwargs(
+        FireboltCredentials(
+            client_id='test-id',
+            client_secret='test-secret',
+            database='test-db',
+            schema='test-schema',
+            engine_name='my-engine',
+            account_name='my-account',
+        )
+    )
+    assert kwargs['url'] is None
+    assert kwargs['engine_name'] == 'my-engine'
+    assert kwargs['account_name'] == 'my-account'
+
+
 @mark.parametrize(
     'column,expected',
     [
