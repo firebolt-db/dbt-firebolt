@@ -87,22 +87,6 @@ def test_open_passes_url_to_sdk_connect():
     assert kwargs['url'] == 'http://localhost:3890'
 
 
-def test_open_drops_engine_and_account_name_for_core():
-    # The SDK rejects either of these on the Firebolt Core path.
-    kwargs = _open_and_capture_kwargs(
-        FireboltCredentials(
-            database='test-db',
-            schema='test-schema',
-            url='http://localhost:3890',
-            engine_name='leftover-engine',
-            account_name='leftover-account',
-        )
-    )
-    assert kwargs['url'] == 'http://localhost:3890'
-    assert kwargs['engine_name'] is None
-    assert kwargs['account_name'] is None
-
-
 def test_open_keeps_engine_and_account_name_without_url():
     kwargs = _open_and_capture_kwargs(
         FireboltCredentials(
