@@ -37,7 +37,7 @@
     {%- set primary_index = config.get('primary_index') -%}
     {%- set incremental_strategy = config.get('incremental_strategy') -%}
     {%- set partitions = config.get('partition_by') %}
-    CREATE{{ ' ' ~ table_type if table_type else '' }} TABLE IF NOT EXISTS {{ relation }}
+    CREATE {{ table_type }} TABLE IF NOT EXISTS {{ relation }}
 
     {%- set contract_config = config.get('contract') -%}
     {%- if contract_config.enforced -%}

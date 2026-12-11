@@ -255,6 +255,10 @@ class TestFireboltCorrectTypeMaterialisation(BaseGenericTests):
             )
             assert results is not None, f'Command {command} failed'
 
+            # On Core the empty table type renders as 'CREATE  TABLE'; collapse
+            # whitespace so the checks below are not sensitive to it.
+            log_output = ' '.join(log_output.split())
+
             # Check for unexpected table type - fail immediately if found
             for unexpected_table_query in unexpected_table_queries:
                 assert unexpected_table_query not in log_output, (
