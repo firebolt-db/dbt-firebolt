@@ -29,7 +29,7 @@
     {%- endif -%}
 
     {%- set is_firebolt_core = target.url is defined and target.url -%}
-    {%- set default_table_type = 'fact' if is_firebolt_core else 'dimension' -%}
+    {%- set default_table_type = '' if is_firebolt_core else 'dimension' -%}
     {%- set table_type = config.get(
         'table_type',
         default = default_table_type
@@ -37,7 +37,7 @@
     {%- set primary_index = config.get('primary_index') -%}
     {%- set incremental_strategy = config.get('incremental_strategy') -%}
     {%- set partitions = config.get('partition_by') %}
-    CREATE {{ table_type }} TABLE IF NOT EXISTS {{ relation }}
+    CREATE{{ ' ' ~ table_type if table_type else '' }} TABLE IF NOT EXISTS {{ relation }}
 
     {%- set contract_config = config.get('contract') -%}
     {%- if contract_config.enforced -%}
