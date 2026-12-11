@@ -119,13 +119,31 @@ class FireboltConnectionManager(SQLConnectionManager):
         credentials = connection.credentials
         auth: Auth = _determine_auth(credentials)
 
+        # `url` means Firebolt Core, and the SDK rejects engine_name and
+        # account_name outright on that path, so a profile that still carries
+        # them over from a Cloud setup would fail to connect at all. Drop them
+        # here instead, and say so.
+        is_core = bool(credentials.url)
+        if is_core:
+            ignored = [
+                key
+                for key in ('engine_name', 'account_name')
+                if getattr(credentials, key)
+            ]
+            if ignored:
+                logger.warning(
+                    f'Ignoring {", ".join(ignored)}: Firebolt Core connections '
+                    'are configured by `url` alone.'
+                )
+
         def connect() -> SDKConnection:
             handle = sdk_connect(
                 auth=auth,
-                engine_name=credentials.engine_name,
+                engine_name=None if is_core else credentials.engine_name,
                 database=credentials.database,
                 api_endpoint=credentials.api_endpoint,
-                account_name=credentials.account_name,
+                account_name=None if is_core else credentials.account_name,
+                url=credentials.url,
             )
             handle.cursor().execute('SELECT 1')
             return handle
